@@ -21,4 +21,4 @@ Hello! I am Yim Tangheang a Computer Science student specializing in Software En
 
 ## Contact
 
-- GitHub: @Heang7
+- connect with me on [https://www.linkedin.com/in/heang7-undefined-57b726458]
